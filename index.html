@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portal informasi dan akademik Smart School SMK Cibening." />
+  <title>Smart School | SMK Cibening</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Login demo: autentikasi sungguhan memerlukan backend -->
+  <section class="login-screen" id="loginScreen" aria-labelledby="loginTitle">
+    <form class="login-card" id="loginForm">
+      <img src="logo-smk-cibening.png" alt="Logo SMK Cibening" class="login-logo" />
+      <p class="eyebrow">Portal Digital Sekolah</p>
+      <h1 id="loginTitle">Selamat Datang</h1>
+      <p class="login-subtitle">Masuk ke Smart School SMK Cibening</p>
+      <label for="loginUsername">Nama pengguna</label>
+      <input id="loginUsername" name="username" autocomplete="username" placeholder="Masukkan nama pengguna" required />
+      <label for="loginPassword">Kata sandi</label>
+      <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required />
+      <p class="login-error" id="loginError" role="alert"></p>
+      <button class="primary-button login-submit" type="submit">Masuk</button>
+      <div class="demo-accounts">
+        <strong>Akun demo untuk mencoba</strong>
+        <span>Siswa: <b>siswa</b> / <b>siswa123</b></span>
+        <span>Guru: <b>guru</b> / <b>guru123</b></span>
+        <span>Admin: <b>admin</b> / <b>admin123</b></span>
+      </div>
+      <small class="demo-warning">Mode demonstrasi. Akun ini belum menggunakan server atau database.</small>
+    </form>
+  </section>
+
+  <div class="app-shell" id="appShell" hidden>
+    <aside class="sidebar">
+      <div class="brand"><h2>Smart School</h2><span>SMK Cibening</span></div>
+      <nav class="nav-menu" aria-label="Navigasi utama">
+        <a href="#dashboard" class="active"><span>🏠</span> Dashboard</a>
+        <a href="#guru"><span>👨‍🏫</span> Daftar Guru</a>
+        <a href="#informasi"><span>🏫</span> Informasi Sekolah</a>
+        <a href="#ekskul"><span>🏅</span> Ekstrakurikuler</a>
+        <a href="#kalender"><span>🗓️</span> Kalender</a>
+        <a href="#pengumuman"><span>📢</span> Pengumuman</a>
+      </nav>
+      <div class="sidebar-card">
+        <p>Tahun Pelajaran</p><strong>2026 / 2027</strong>
+        <a href="#kalender">Lihat kalender <span aria-hidden="true">→</span></a>
+      </div>
+      <button class="logout-button" id="logoutButton" type="button">↪ Keluar</button>
+    </aside>
+
+    <main class="main-content" id="dashboard">
+      <header class="topbar">
+        <div class="page-title">
+          <div class="dashboard-school-brand">
+            <img class="dashboard-school-logo" src="logo-smk-cibening.png" alt="Logo SMK Cibening" />
+            <span class="dashboard-school-name">SMK CIBENING</span>
+          </div>
+          <h1>Dashboard</h1>
+        </div>
+        <div class="top-actions">
+          <label class="search-box" for="globalSearch"><span aria-hidden="true">⌕</span><input id="globalSearch" type="search" placeholder="Cari guru atau informasi..." autocomplete="off" /></label>
+          <span class="search-status" id="searchStatus" role="status" aria-live="polite"></span>
+          <div class="profile"><div class="avatar" id="profileAvatar">S</div><div><strong id="profileName">Siswa</strong><span id="profileRole">Siswa</span></div></div>
+        </div>
+      </header>
+
+      <section class="welcome" aria-labelledby="welcome-title">
+        <div><span class="badge">Portal informasi SMK Cibening</span><h2 id="welcome-title">Selamat datang di Smart School 👋</h2><p>Temukan informasi sekolah, guru, kegiatan, dan agenda penting dalam satu tempat.</p></div>
+        <a class="welcome-button" href="#pengumuman">Lihat pengumuman <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="stats-grid" aria-label="Ringkasan informasi">
+        <article class="card accent-blue"><div class="card-top"><span class="card-icon">👨‍🏫</span><span class="card-label">Direktori</span></div><h3>Guru</h3><p>26 nama tersedia</p></article>
+        <article class="card accent-purple"><div class="card-top"><span class="card-icon">🏅</span><span class="card-label">Kegiatan siswa</span></div><h3>Ekstrakurikuler</h3><p>4 pilihan ekskul</p></article>
+        <article class="card accent-green"><div class="card-top"><span class="card-icon">🗓️</span><span class="card-label">Agenda terdekat</span></div><h3>Ujian Akhir Semester</h3><p>7–11 Desember 2026</p></article>
+        <article class="card accent-orange"><div class="card-top"><span class="card-icon">📢</span><span class="card-label">Informasi</span></div><h3>Pengumuman</h3><p>Informasi sekolah terbaru</p></article>
+      </section>
+
+
+      <section class="panel information-center" id="informasi" aria-labelledby="information-title">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Pusat informasi</p>
+            <h2 id="information-title">Mengenal SMK Cibening</h2>
+          </div>
+          <span class="panel-badge">Informasi sekolah</span>
+        </div>
+        <div class="information-hero">
+          <div class="information-logo-wrap">
+            <img src="logo-smk-cibening.png" alt="Logo SMK Cibening" class="information-logo" />
+          </div>
+          <div class="information-hero-copy">
+            <span class="information-kicker">PROFIL SEKOLAH</span>
+            <h3>SMK Cibening</h3>
+            <p>Selamat datang di pusat informasi SMK Cibening. Halaman ini menjadi tempat untuk mengenal identitas sekolah, program pendidikan, fasilitas, dan layanan informasi sekolah.</p>
+            <span class="information-status"><span aria-hidden="true">●</span> Portal informasi sekolah</span>
+          </div>
+        </div>
+
+        <div class="information-grid">
+          <article class="info-card">
+            <div class="info-card-icon">🎯</div>
+            <div>
+              <h3>Visi Sekolah</h3>
+              <p>Mewujudkan insan yang religius, terampil, berkarakter, menguasai ilmu dan teknologi, serta unggul dalam bekerja.</p>
+            </div>
+          </article>
+          <article class="info-card mission-card">
+            <div class="info-card-icon">🧭</div>
+            <div>
+              <h3>Misi Sekolah</h3>
+              <ol class="info-list mission-list">
+                <li>Menumbuhkan kegiatan bernuansa agamis, berbudaya dan berbudi pekerti luhur.</li>
+                <li>Meningkatkan disiplin dan menumbuhkan karakter terhadap norma yang berlaku.</li>
+                <li>Mewujudkan pembelajaran yang efektif, kreatif dan inovatif.</li>
+                <li>Mewujudkan SMK yang berwawasan global dan berdaya saing dalam IPTEK.</li>
+                <li>Mewujudkan lulusan SMK yang bermutu serta unggul dalam bekerja.</li>
+                <li>Menjalin kerjasama dengan dunia usaha dan dunia industri (DuDi) serta masyarakat.</li>
+                <li>Menumbuhkan jiwa kewirausahaan bagi warga sekolah.</li>
+                <li>Meningkatkan potensi, kemampuan serta komitmen tenaga pendidik dan kependidikan dalam bekerja.</li>
+              </ol>
+            </div>
+          </article>
+          <article class="info-card">
+            <div class="info-card-icon">🧰</div>
+            <div>
+              <h3>Program Keahlian</h3>
+              <ul class="info-list program-list">
+                <li><strong>TKJ</strong><span>Program keahlian TKJ</span></li>
+                <li class="program-highlight"><strong>ACP</strong><span>Axioo Class Program — kelas unggulan pada program TKJ</span></li>
+                <li><strong>TSM</strong><span>Program keahlian TSM</span></li>
+                <li><strong>AKL</strong><span>Program keahlian AKL</span></li>
+              </ul>
+            </div>
+          </article>
+          <article class="info-card">
+            <div class="info-card-icon">🏢</div>
+            <div>
+              <h3>Fasilitas Sekolah</h3>
+              <ul class="info-list facility-list">
+                <li>Bengkel TSM</li>
+                <li>Laboratorium Komputer (LAB KOM)</li>
+                <li>RPS (Ruang Praktek Sekolah)</li>
+              </ul>
+            </div>
+          </article>
+          <article class="info-card">
+            <div class="info-card-icon">👨‍🏫</div>
+            <div>
+              <h3>Tenaga Pendidik</h3>
+              <p>Lihat direktori guru SMK Cibening pada bagian Daftar Guru yang tersedia di portal ini.</p>
+              <a class="info-card-link" href="#guru">Buka daftar guru <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="info-card">
+            <div class="info-card-icon">🏅</div>
+            <div>
+              <h3>Ekstrakurikuler</h3>
+              <p>Kenali kegiatan IRMA, Paskibra, PMR, dan Pramuka beserta logo masing-masing.</p>
+              <a class="info-card-link" href="#ekskul">Lihat ekstrakurikuler <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="info-card">
+            <div class="info-card-icon">📍</div>
+            <div>
+              <h3>Alamat Sekolah</h3>
+              <p>WQR8+49R, Cibingbin, Kabupaten Kuningan, Jawa Barat 45587.</p>
+              <a class="info-card-link" href="https://www.google.com/maps/search/?api=1&query=WQR8%2B49R%2C+Cibingbin%2C+Kabupaten+Kuningan%2C+Jawa+Barat+45587" target="_blank" rel="noopener noreferrer">Lihat lokasi di Google Maps <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="info-card">
+            <div class="info-card-icon">☎️</div>
+            <div>
+              <h3>Kontak Sekolah</h3>
+              <p>Hubungi SMK Cibening melalui nomor telepon berikut:</p>
+              <a class="info-card-link" href="tel:+6285798089264">0857-9808-9264 <span aria-hidden="true">↗</span></a>
+              <a class="info-card-link" href="https://wa.me/6285798089264" target="_blank" rel="noopener noreferrer">Hubungi melalui WhatsApp <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="information-note">
+          <strong>Informasi SMK Cibening</strong>
+          <p>Informasi program keahlian, fasilitas, visi, misi, alamat, dan kontak ditampilkan berdasarkan data yang telah diberikan.</p>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <section class="panel teacher-panel" id="guru" aria-labelledby="teacher-title">
+          <div class="panel-header"><div><p class="eyebrow">Direktori</p><h2 id="teacher-title">Kenali Guru Kami</h2></div><span class="panel-badge">26 nama</span></div>
+          <p class="panel-description">Guru-guru SMK Cibening yang mendampingi perjalanan belajar siswa.</p>
+          <div class="teacher-list" id="teacherList">
+            <div class="teacher-item"><div class="teacher-avatar">01</div><strong>Riang Giantara, S.E.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">02</div><strong>Titin, S.Pd.I.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">03</div><strong>Abdul Hamid, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">04</div><strong>Teguh Rifadly Ilmy, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">05</div><strong>Sri Achviyani, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">06</div><strong>Sunengsih, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">07</div><strong>Cucun Apriatna, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">08</div><strong>Elin Lisviana Hermayani, S.Pd.I.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">09</div><strong>Titi Rohati, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">10</div><strong>Wiwin Juwinrat, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">11</div><strong>Ika Rosita, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">12</div><strong>Udin Sahrudin, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">13</div><strong>Sri Mulyasih, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">14</div><strong>Cep Somantri, M.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">15</div><strong>Tati Hartati, S.Kom.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">16</div><strong>Kakah Kurniani, S.AB.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">17</div><strong>Abdul Gofur, S.Kom.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">18</div><strong>Rani Wilda Fauziyah, S.Li.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">19</div><strong>Panji Suargi, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">20</div><strong>Rizka Rahmiyati, M.E.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">21</div><strong>Muhammad Faqih Hibatullah, S.T.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">22</div><strong>Irwan Ewanda, S.Pd.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">23</div><strong>Mamat Rahmat, S.T.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">24</div><strong>Yogi Dwiariyanto, S.Kom.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">25</div><strong>Mia Sri Patmiarti, S.H.</strong></div>
+            <div class="teacher-item"><div class="teacher-avatar">26</div><strong>Mela Meilawati, S.Pd.</strong></div>
+          </div>
+          <p class="data-note">Daftar 26 nama guru ditampilkan sesuai data daftar guru yang diberikan.</p>
+        </section>
+
+        <div class="side-stack">
+          <section class="panel announcement-panel" id="pengumuman" aria-labelledby="announcement-title">
+            <div class="panel-header small"><div><p class="eyebrow">Informasi resmi</p><h2 id="announcement-title">Pengumuman Sekolah</h2></div><span class="notice-icon">📢</span></div>
+            <article class="featured-announcement">
+              <span class="announcement-tag">PENTING · AKADEMIK</span>
+              <h3>Pelaksanaan Ujian Akhir Semester</h3>
+              <p>Ujian Akhir Semester akan dilaksanakan pada tanggal <strong>7–11 Desember 2026</strong>. Seluruh siswa diharapkan mempersiapkan diri dan mengikuti ujian sesuai ketentuan sekolah.</p>
+              <small>SMK Cibening · Tahun Pelajaran 2026/2027</small>
+            </article>
+            <ul class="announcement-list"><li>Informasi teknis dan pembagian ruang ujian akan diumumkan oleh pihak sekolah.</li></ul>
+          </section>
+
+          <section class="panel" id="kalender" aria-labelledby="calendar-title">
+            <div class="panel-header small calendar-heading"><div><p class="eyebrow">Agenda sekolah</p><h2 id="calendar-title">Kalender Akademik</h2></div></div>
+            <div class="calendar-toolbar"><button type="button" id="prevMonth" aria-label="Bulan sebelumnya">‹</button><h3 id="calendarMonth">November 2026</h3><button type="button" id="nextMonth" aria-label="Bulan berikutnya">›</button></div>
+            <button class="calendar-today-button" type="button" id="todayMonth">Kembali ke bulan ini</button>
+            <div class="calendar-grid" id="calendarGrid" aria-label="Kalender bulanan"></div>
+            <div class="calendar-legend"><span class="legend-dot"></span> Agenda sekolah</div>
+            <div class="calendar-event" id="calendarEvent" aria-live="polite"><strong>Agenda bulan ini</strong><span>Pilih tanggal untuk melihat agenda sekolah.</span></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="panel extracurricular-panel" id="ekskul" aria-labelledby="ekskul-title">
+        <div class="panel-header"><div><p class="eyebrow">Pengembangan diri</p><h2 id="ekskul-title">Ekstrakurikuler</h2></div><span class="panel-badge">4 ekskul</span></div>
+        <p class="panel-description">Pilih kegiatan ekstrakurikuler untuk mengembangkan minat, bakat, dan keterampilan.</p>
+        <div class="extracurricular-grid">
+          <article class="extracurricular-card">
+            <div class="club-logo-frame"><img src="logo-irma.png" alt="Logo IRMA SMK Cibening" class="club-logo" /></div>
+            <h3>IRMA</h3><p>Ikatan Remaja Masjid</p>
+          </article>
+          <article class="extracurricular-card">
+            <div class="club-logo-frame"><img src="logo-paskibra.png" alt="Logo Paskibra SMK Cibening" class="club-logo" /></div>
+            <h3>PASKIBRA</h3><p>Pasukan Pengibar Bendera</p>
+          </article>
+          <article class="extracurricular-card">
+            <div class="club-logo-frame"><img src="logo-pmr.png" alt="Logo PMR Wira SMK Cibening" class="club-logo" /></div>
+            <h3>PMR</h3><p>Palang Merah Remaja</p>
+          </article>
+          <article class="extracurricular-card">
+            <div class="club-logo-frame"><img src="logo-pramuka.png" alt="Logo Ambalan Nyizella 05062" class="club-logo" /></div>
+            <h3>PRAMUKA</h3><p>Ambalan Nyizella · 05062</p>
+          </article>
+        </div>
+        <p class="data-note">Informasi jadwal latihan dan pembina dapat ditambahkan setelah datanya tersedia.</p>
+      </section>
+      <footer class="site-footer"><strong>Smart School · SMK Cibening</strong><span>Portal informasi sekolah</span><small>© 2026 SMK Cibening. Informasi dapat diperbarui oleh pihak sekolah.</small></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
