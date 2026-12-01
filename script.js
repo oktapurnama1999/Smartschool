@@ -3,7 +3,7 @@ const demoAccounts = {
   // Akun khusus untuk pengujian proyek Smart School.
   // Catatan: akun frontend ini bukan autentikasi aman untuk website publik.
   okta: { password: "200820", name: "Okta", role: "Siswa" },
-  "tati.hartati": { password: "Tati#Cibening26", name: "Tati Hartati", role: "Guru" },
+  "tati hartati": { password: "Tati#Cibening26", name: "Tati Hartati", role: "Guru" },
 
   // Akun demo lama tetap tersedia untuk pengujian.
   siswa: { password: "siswa123", name: "Siswa", role: "Siswa" },
